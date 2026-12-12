@@ -2,9 +2,9 @@ from typing import List
 
 from fastapi import HTTPException, status
 
-from app.repositories.user_repository import UserRepository
-from app.models.user import User
-from app.schemas.user import UserUpdate
+from services.auth_service.app.repositories.user_repository import UserRepository
+from services.auth_service.app.models.user import User
+from services.auth_service.app.schemas.user import UserUpdate
 
 
 class UserService:
@@ -65,5 +65,5 @@ class UserService:
             await self.user_repository.delete(user)
             await self.user_repository.db.commit()
         except Exception:
-            await self.user_repository.rollback()
+            await self.user_repository.db.rollback()
             raise

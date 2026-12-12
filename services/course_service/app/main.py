@@ -2,9 +2,9 @@ from fastapi import FastAPI, Request
 from fastapi.responses import JSONResponse
 
 
-from app.api.routes import router
-from app.api.courses import courses_router
-from app.core.exceptions import CourseNotFoundError
+from services.course_service.app.api.routes import router
+from services.course_service.app.api.courses import courses_router
+from services.course_service.app.core.exceptions import CourseNotFoundError
 
 app = FastAPI(
     title="Course Service",

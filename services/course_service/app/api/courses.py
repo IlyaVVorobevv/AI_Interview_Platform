@@ -1,12 +1,11 @@
 from typing import List
-from fastapi import APIRouter, Depends, Path, status
-from fastapi.params import Query
+from fastapi import APIRouter, Depends, Path, Query, status
 from sqlalchemy.ext.asyncio import AsyncSession
 
-from app.database.session import get_db
-from app.repositories.course import CourseRepository
-from app.services.course import CourseService
-from app.schemas.course import CourseRead, CourseCreate, CourseUpdate
+from services.course_service.app.database.session import get_db
+from services.course_service.app.repositories.course import CourseRepository
+from services.course_service.app.services.course import CourseService
+from services.course_service.app.schemas.course import CourseRead, CourseCreate, CourseUpdate
 
 
 async def get_course_service(db: AsyncSession = Depends(get_db)):

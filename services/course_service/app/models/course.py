@@ -1,6 +1,6 @@
 import datetime
 
-from app.database.base import Base
+from services.course_service.app.database.base import Base
 from sqlalchemy import String, Text, Boolean, DateTime, func, CheckConstraint
 from sqlalchemy.orm import Mapped, mapped_column
 

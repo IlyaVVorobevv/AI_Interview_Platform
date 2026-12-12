@@ -1,6 +1,13 @@
 fastapi
 uvicorn
-pydantic-settings
+pydantic[email]>=2,<3
+pydantic-settings>=2,<3
+SQLAlchemy[asyncio]>=2,<3
+asyncpg
+alembic>=1.16,<2
+python-jose[cryptography]
+pwdlib[argon2]
+python-multipart
 pytest
 pytest-asyncio
 httpx

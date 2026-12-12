@@ -1,10 +1,9 @@
 from fastapi import HTTPException, status
-from watchfiles import awatch
 
-from app.models.course import Course
-from app.schemas.course import CourseCreate, CourseUpdate
-from app.repositories.course import CourseRepository
-from app.core.exceptions import CourseNotFoundError
+from services.course_service.app.models.course import Course
+from services.course_service.app.schemas.course import CourseCreate, CourseUpdate
+from services.course_service.app.repositories.course import CourseRepository
+from services.course_service.app.core.exceptions import CourseNotFoundError
 
 
 class CourseService:

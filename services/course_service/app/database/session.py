@@ -1,5 +1,5 @@
 from sqlalchemy.ext.asyncio import create_async_engine, async_sessionmaker
-from app.core.config import settings
+from services.course_service.app.core.config import settings
 
 
 DATABASE_URL = settings.DB_URL

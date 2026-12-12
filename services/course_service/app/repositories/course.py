@@ -1,6 +1,6 @@
 from sqlalchemy.ext.asyncio import AsyncSession
 
-from app.models.course import Course
+from services.course_service.app.models.course import Course
 from shared.repositories.base import BaseRepository
 
 

@@ -1,11 +1,11 @@
 from fastapi import HTTPException, status
 from pydantic import EmailStr
 
-from app.repositories.user_repository import UserRepository
-from app.schemas.user import UserCreate, UserLogin
-from app.models.user import User
-from app.security.jwt import create_access_token
-from app.security.password import hash_password, verify_password
+from services.auth_service.app.repositories.user_repository import UserRepository
+from services.auth_service.app.schemas.user import UserCreate, UserLogin
+from services.auth_service.app.models.user import User
+from services.auth_service.app.security.jwt import create_access_token
+from services.auth_service.app.security.password import hash_password, verify_password
 
 
 class AuthService:

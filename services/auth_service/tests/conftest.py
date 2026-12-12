@@ -5,12 +5,12 @@ from sqlalchemy import select
 
 import pytest_asyncio
 
-from app.main import app
-from app.models.user import User
-from app.database.session import get_db
-from app.database.base import Base
-from app.database.config import settings
-from app.repositories.user_repository import UserRepository
+from services.auth_service.app.main import app
+from services.auth_service.app.models.user import User
+from services.auth_service.app.database.session import get_db
+from services.auth_service.app.database.base import Base
+from services.auth_service.app.database.config import settings
+from services.auth_service.app.repositories.user_repository import UserRepository
 
 
 TEST_DATABASE_URL = settings.test_database_url

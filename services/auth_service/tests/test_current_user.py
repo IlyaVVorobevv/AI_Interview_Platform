@@ -1,8 +1,6 @@
 import pytest
 
-from app.repositories.user_repository import UserRepository
-from app.security.jwt import get_current_active_user, get_current_superuser
-from tests.conftest import db_session
+from services.auth_service.app.repositories.user_repository import UserRepository
 
 
 @pytest.mark.asyncio

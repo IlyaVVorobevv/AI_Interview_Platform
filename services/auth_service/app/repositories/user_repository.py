@@ -2,7 +2,7 @@ from pydantic import EmailStr
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy import select
 
-from app.models.user import User
+from services.auth_service.app.models.user import User
 from shared.repositories.base import BaseRepository
 
 

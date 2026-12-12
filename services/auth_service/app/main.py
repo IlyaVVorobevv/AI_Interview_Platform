@@ -1,7 +1,7 @@
 from fastapi import FastAPI
-from app.api.routes import router
-from app.api.auth import router_auth
-from app.api.users import router_user
+from services.auth_service.app.api.routes import router
+from services.auth_service.app.api.auth import router_auth
+from services.auth_service.app.api.users import router_user
 
 
 app = FastAPI(

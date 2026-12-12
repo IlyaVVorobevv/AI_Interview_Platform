@@ -1,12 +1,12 @@
 from fastapi import APIRouter, Depends, Query, Path, status
 from sqlalchemy.ext.asyncio import AsyncSession
 
-from app.database.session import get_db
-from app.repositories.user_repository import UserRepository
-from app.services.user_service import UserService
-from app.schemas.user import UserResponse, UserUpdate
-from app.models.user import User
-from app.security.jwt import get_current_active_user, get_current_superuser
+from services.auth_service.app.database.session import get_db
+from services.auth_service.app.repositories.user_repository import UserRepository
+from services.auth_service.app.services.user_service import UserService
+from services.auth_service.app.schemas.user import UserResponse, UserUpdate
+from services.auth_service.app.models.user import User
+from services.auth_service.app.security.jwt import get_current_active_user, get_current_superuser
 
 async def get_user_service(db: AsyncSession = Depends(get_db)) -> UserService:
     repository = UserRepository(db)

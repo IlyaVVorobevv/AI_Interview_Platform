@@ -2,11 +2,11 @@ from fastapi import APIRouter, Depends
 from fastapi.security import OAuth2PasswordRequestForm
 from sqlalchemy.ext.asyncio import AsyncSession
 
-from app.schemas.token import Token
-from app.schemas.user import UserCreate, UserResponse, UserLogin
-from app.repositories.user_repository import UserRepository
-from app.services.auth_service import AuthService
-from app.database.session import get_db
+from services.auth_service.app.schemas.token import Token
+from services.auth_service.app.schemas.user import UserCreate, UserResponse, UserLogin
+from services.auth_service.app.repositories.user_repository import UserRepository
+from services.auth_service.app.services.auth_service import AuthService
+from services.auth_service.app.database.session import get_db
 
 
 async def get_auth_service(db: AsyncSession = Depends(get_db)) -> AuthService:

@@ -1,5 +1,5 @@
 from sqlalchemy.ext.asyncio import create_async_engine, async_sessionmaker
-from app.database.config import settings
+from services.auth_service.app.database.config import settings
 
 
 DATABASE_URL = settings.database_url

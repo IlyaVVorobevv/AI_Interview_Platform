@@ -5,9 +5,8 @@ from sqlalchemy import pool
 
 from alembic import context
 
-from app.database.config import settings
-from app.database.base import Base
-import app.models
+from services.auth_service.app.database.config import settings
+from services.auth_service.app.models import User
 import asyncio
 
 
@@ -18,7 +17,7 @@ if config.config_file_name is not None:
 
 config.set_main_option("sqlalchemy.url", settings.database_url)
 
-target_metadata = Base.metadata
+target_metadata = User.metadata
 
 
 def run_migrations_offline() -> None:
